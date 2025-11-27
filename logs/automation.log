@@ -1,0 +1,24 @@
+2025-11-27 17:15:06 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:06 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:06 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:06 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:06 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:11 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:31 INFO  [main] testBase.BaseClass - Finished TC_003
+2025-11-27 17:15:31 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:31 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:31 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:31 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:15:31 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:17:40 INFO  [main] org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Niroja\eclipse-workspace\Java\Javaprogramming\OpencartTestNgFramework\master.xml
+
+2025-11-27 17:17:41 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 142.0.7444.175 (resolved driver for Chrome 142)
+2025-11-27 17:17:41 INFO  [main] io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Niroja\.cache\selenium\chromedriver\win64\142.0.7444.175\chromedriver.exe
+2025-11-27 17:17:48 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:20:12 INFO  [main] testBase.BaseClass - Finished TC_003
+2025-11-27 17:20:12 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:20:12 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:20:12 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:20:13 INFO  [main] testBase.BaseClass - Starting TC_003
+2025-11-27 17:20:13 INFO  [main] testBase.BaseClass - Starting TC_003
