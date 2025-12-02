@@ -11,7 +11,7 @@ import testBase.BaseClass;
 public class TC002_LogintoApplication extends BaseClass {
 	
 	
-	@Test
+	@Test(groups= {"Sanity", "Master"})
 	public void verifyLogin() {
 		
 		logger.info("***Starting TC002_LogintoApplication ***");

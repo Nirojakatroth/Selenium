@@ -38,7 +38,7 @@ public class DataProviders {
         ExcelUtil xl = new ExcelUtil(path);
 
         int lastRow = xl.getRowCount("Sheet1");     // ✔ last row index (0-based)
-        int totalCols = xl.getCellCount("Sheet1", 0); // ✔ read header row for col count
+        int totalCols = xl.getCellCount("Sheet1", 1); // ✔ read header row for col count
 
         Object[][] loginData = new Object[lastRow][totalCols];
 
